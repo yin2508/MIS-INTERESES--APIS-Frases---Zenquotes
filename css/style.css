@@ -1,0 +1,201 @@
+/* ===========================================
+   Estilos principales de mi página personal
+   Inspirados en la danza y el maquillaje
+=========================================== */
+
+/* FUENTES */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap');
+
+:root {
+  --accent: #cc0000;
+  --bg: #fff8f0;
+  --section-bg: #fff0f0;
+  --muted: #6b7280;
+}
+
+* { box-sizing: border-box; }
+body {
+  font-family: 'Playfair Display', serif;
+  background-color: var(--bg);
+  color: #333;
+  margin: 0;
+  padding: 0 20px;
+  line-height: 1.6;
+}
+
+#site-header {
+  text-align: center;
+  padding: 20px 10px;
+  background-color: #ffe6e6;
+  border-bottom: 3px solid #ffcccc;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#titulo { margin: 6px 0; font-size: 1.6rem; }
+
+.header-img {
+  max-width: 180px;
+  height: auto;
+  border-radius: 10px;
+  margin-top: 10px;
+  box-shadow: 0 5px 15px rgba(255, 102, 102, 0.2);
+  transition: transform 0.3s;
+}
+.header-img:hover { transform: scale(1.05); }
+
+#main-nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 18px;
+  padding: 8px 0;
+  margin: 8px 0 0 0;
+  flex-wrap: wrap;
+}
+#main-nav a {
+  text-decoration: none;
+  color: var(--accent);
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 7px;
+  transition: background-color 0.3s, color 0.3s;
+}
+#main-nav a:hover { background-color: #ffcccc; color: #ff0000; }
+
+main { margin-top: 260px; max-width: 1100px; margin-left: auto; margin-right: auto; }
+
+section {
+  margin: 20px auto;
+  padding: 18px;
+  max-width: 900px;
+  background-color: var(--section-bg);
+  border-left: 6px solid #ffcccc;
+  border-radius: 10px;
+  box-shadow: 0 5px 18px rgba(255, 152, 152, 0.12);
+}
+
+table { width: 100%; border-collapse: collapse; text-align: center; }
+th, td { border: 1px solid #ffcccc; padding: 10px; }
+th { background-color: #ffd6d6; }
+tr:hover { background-color: #ffe6e6; }
+
+ul { list-style-type: square; padding-left: 20px; }
+
+.btn {
+  display: inline-block;
+  padding: 10px 14px;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: transform .12s, background-color .12s;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn.secondary { background: transparent; color: var(--accent); border: 2px solid rgba(204,0,0,0.12); }
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+  margin: 0 auto;
+}
+form input, form textarea { padding: 12px; margin-bottom: 12px; border: 2px solid #ffcccc; border-radius: 7px; font-size: 1rem; }
+form input:focus, form textarea:focus { outline: 2px solid #ff9999; }
+
+.card-api {
+  background-color: #ffe6eb;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+#frase {
+  font-size: 1.3em;
+  color: #333;
+  font-style: italic;
+  margin: 20px 0;
+  transition: opacity 0.4s ease-in-out;
+}
+
+#autor {
+  color: #777;
+  font-size: 0.95em;
+}
+
+.botones {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn {
+  background-color: #ff6b81;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #ff4d6d;
+}
+
+.nota {
+  font-size: 0.9em;
+  color: #555;
+  margin-top: 15px;
+}
+
+#historial-citas {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 20px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+#lista-citas {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#lista-citas li {
+  background-color: #fff0f5;
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 8px;
+  font-size: 0.95em;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #ffe6e6;
+  border-top: 3px solid #ffcccc;
+  border-radius: 0 0 8px 8px;
+  font-weight: 700;
+  color: var(--accent);
+  margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+  body { padding: 10px; }
+  #main-nav ul { flex-direction: column; gap: 10px; }
+  section { padding: 15px; }
+  form { max-width: 100%; }
+  .header-img { max-width: 140px; }
+}

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mi Página Personal y Ballet</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- CABECERA -->
+  <header id="site-header">
+    <h1 id="titulo">✨ Mi Mundo: Ballet, Programación y Maquillaje ✨</h1>
+
+    <nav id="main-nav">
+      <ul class="nav-links">
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#intereses">Intereses</a></li>
+        <li><a href="#horarios">Horarios</a></li>
+        <li><a href="#ballet">Ballet</a></li>
+        <li><a href="#api-dinamica">Frases inspiradoras</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <img id="imagen" src="images/ballet.jpg" alt="Imagen principal de ballet" class="header-img">
+  </header>
+
+  <main>
+    <!-- SECCIONES -->
+    <section id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <p>¡Hola! Soy estudiante de 4to cuatrimestre de Programación en la PUCMM. Desde los 7 años practico danza y por eso la amo tanto...</p>
+    </section>
+
+    <section id="intereses">
+      <h2>Mis intereses</h2>
+      <ul>
+        <li>Perfeccionarme en programación</li>
+        <li>Seguir aprendiendo danza</li>
+        <li>Aprender y mejorar en maquillaje</li>
+      </ul>
+    </section>
+
+    <section id="horarios">
+      <h2>Mis horarios</h2>
+      <table class="tabla-horarios">
+        <thead>
+          <tr><th>Día</th><th>Horario</th><th>Actividad</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Lunes</td><td>5:00am - 6:00am</td><td>Ejercicio</td></tr>
+          <tr><td>Lunes</td><td>8:00am - 5:00pm</td><td>Trabajo</td></tr>
+          <tr><td>Lunes</td><td>6:00pm - 10:00pm</td><td>Estudio en PUCMM</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="ballet">
+      <h2>Introducción al Ballet</h2>
+      <p>El ballet es una forma de danza artística escénica que combina una técnica formalizada de movimientos corporales...</p>
+    </section>
+
+    <!-- SECCIÓN API DE FRASES -->
+    <section id="api-dinamica">
+      <div class="card-api">
+        <h2>✨ Frases Inspiradoras ✨</h2>
+        <p class="descripcion">
+          Las frases aquí son inspiradoras y están pensadas para motivarte a persistir y seguir aprendiendo.
+        </p>
+
+        <div id="frase-contenedor">
+          <blockquote id="frase">Cargando frase...</blockquote>
+          <p id="autor"></p>
+        </div>
+
+        <div class="botones">
+          <button id="btn-cargar" class="btn">Cargar frase</button>
+          <button id="btn-guardar" class="btn">Guardar en historial</button>
+        </div>
+
+        <p class="nota">Se cargará una frase local si la API no responde correctamente.</p>
+      </div>
+
+      <div id="historial-citas" style="display:none;">
+        <h3>Historial de frases</h3>
+        <ul id="lista-citas"></ul>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto">
+      <h2>Deja tus comentarios:</h2>
+      <form id="miFormulario">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" required>
+
+        <label for="correo">Correo:</label>
+        <input type="email" id="correo" required>
+
+        <label for="comentario">Comentario:</label>
+        <textarea id="comentario" rows="4"></textarea>
+
+        <button type="submit" class="btn">Enviar</button>
+      </form>
+
+      <div id="mensaje" style="margin-top:12px;"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Yineth Herrera - Estudiante de Técnico Superior en Desarrollo de Aplicaciones Multiplataforma - PUCMM</p>
+    <p><a href="https://www.instagram.com/yin2508" target="_blank" rel="noopener"> Conoce de mí a través de mi Instagram Personal / Programación</a></p>
+    <p><a href="https://www.instagram.com/yinmakeup" target="_blank" rel="noopener">Para ver como maquillo, mi Instagram de Makeup Artist</a></p>
+    <p><a href="https://www.instagram.com/yindance25" target="_blank" rel="noopener">Para verme Bailar, mi Instagram de Danza</a></p>
+    <p><a href="https://whatsapp.com/dl/" target="_blank" rel="noopener">Contáctame a través de mi WhatsApp: 8494029370</a></p>
+    <p>Dirección: Calle Ciudad de Heredia 10, Casa No. 35. Sector Honduras. Distrito Nacional, República Dominicana</p>
+  </footer>
+
+  <script src="javascript.js"></script>
+</body>
+</html>
